@@ -447,7 +447,7 @@ DOMAIN,hunliji.com
 DOMAIN,mixcapp.com
 DOMAIN,chagee.com
 DOMAIN,zpmc.com
-DOMAIN,alibaba-inc.com
+DOMAIN-SUFFIX,alibaba-inc.com
 DOMAIN,okjike.com
 DOMAIN,leiting.com
 DOMAIN,apps.telefen.com
