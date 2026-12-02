@@ -427,6 +427,13 @@ DOMAIN-SUFFIX,h3cmall.com
 
 # > QWEN
 DOMAIN-SUFFIX,qianwenaiapi.com
+DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
+DOMAIN-SUFFIX,qwencloud.com
+DOMAIN-SUFFIX,qwencloudapi.com
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,qwenlm.io
 
 # > Domestic Services (iPhone Traffic Audit)
 DOMAIN-SUFFIX,ctrip.com
