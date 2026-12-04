@@ -6,14 +6,12 @@ AI	rule/ai/Copilot.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_
 AI	rule/ai/Notion.list	https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Notion/Notion.list
 AI	rule/ai/OpenAI.list	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/OpenAI/OpenAI.list
 AI	rule/ai/gemini.list	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/Gemini/Gemini.list
-AI Suite	rule/google/Gemini.list	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/Gemini/Gemini.list
-AI Suite	rule/google/OpenAI.list	https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/OpenAI/OpenAI.list
 AdBlock	rule/adblock/AdBlock.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/AdBlock.list
 Apple	rule/apple/Apple Music.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Apple%20Music.list
 Apple	rule/apple/Apple News.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Apple%20News.list
 Apple	rule/apple/Apple TV.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Apple%20TV.list
 Apple	rule/apple/Apple.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Apple.list
-Apple	rule/apple/apple_cdn.conf	https://ruleset.skk.moe/List/non_ip/apple_cdn.conf
+Apple	rule/apple/apple_cdn.domainset	https://ruleset.skk.moe/List/domainset/apple_cdn.conf
 Asian TV	rule/media/Abema TV.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Abema%20TV.list
 Asian TV	rule/media/Bahamut.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Bahamut.list
 Asian TV	rule/media/Bilibili.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Bilibili.list
@@ -58,11 +56,10 @@ Max	rule/media/Max.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Sur
 Microsoft	rule/microsoft/Microsoft.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Microsoft.list
 Netflix	rule/media/Netflix.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Netflix.list
 PayPal	rule/paypal/PayPal.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/PayPal.list
-Proxy	rule/proxy/Discord.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Discord.list
-Proxy	rule/proxy/Proxy.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Proxy.list
-REJECT	rule/adblock/Adblock4limbo_surge.list	https://limbopro.com/Adblock4limbo_surge.list
+Proxy	rule/Proxy/Discord.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Discord.list
+Proxy	rule/Proxy/Proxy.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Proxy.list
 Speedtest	rule/speedtest/Speedtest.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Speedtest.list
 Spotify	rule/media/Spotify.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/Spotify.list
-Telegram	rule/proxy/Telegram.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Telegram.list
+Telegram	rule/Proxy/Telegram.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Telegram.list
 YouTube	rule/media/YouTube Music.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/YouTube%20Music.list
 YouTube	rule/media/YouTube.list	https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/Media/YouTube.list
